@@ -13,14 +13,14 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    ======================================================================== */
 @font-face {
   font-family: "Maitree";
-  src: url("./Fonts/Maitree/Maitree-Regular.ttf") format("truetype");
+ src: url("./Fonts/Actor,Averia_Serif_Libre,Maitree/Maitree/Maitree-Regular.ttf") format("truetype"); 
   font-weight: 400;
   font-style: normal;
   font-display: swap;
 }
 @font-face {
   font-family: "Maitree";
-  src: url("./Fonts/Maitree/Maitree-Bold.ttf") format("truetype");
+  src: url("./Fonts/Actor,Averia_Serif_Libre,Maitree/Maitree/Maitree-Bold.ttf") format("truetype");
   font-weight: 700;
   font-style: normal;
   font-display: swap;
