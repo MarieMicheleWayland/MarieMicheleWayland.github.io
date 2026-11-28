@@ -25,6 +25,27 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   font-style: normal;
   font-display: swap;
 }
+@font-face {
+  font-family: "Actor";
+  src: url("./Fonts/Actor,Averia_Serif_Libre,Maitree/Actor/Actor-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./Fonts/Actor,Averia_Serif_Libre,Maitree/Averia_Serif_Libre/AveriaSerifLibre-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Averia Serif Libre";
+  src: url("./Fonts/Actor,Averia_Serif_Libre,Maitree/Averia_Serif_Libre/AveriaSerifLibre-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 /* ========================================================================
    A. YOUR DESIGN SETTINGS â€” EDIT THESE FIRST
    Brand values live here; each variable explains which site elements it affects.
