@@ -11,7 +11,20 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
    Note: Bootstrap 5.3 compiles some colors into component-specific rules.
    This stylesheet updates those common rules as well as CSS variables.
    ======================================================================== */
-
+@font-face {
+  font-family: "Maitree";
+  src: url("./Fonts/Maitree/Maitree-Regular.ttf") format("truetype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Maitree";
+  src: url("./Fonts/Maitree/Maitree-Bold.ttf") format("truetype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
 /* ========================================================================
    A. YOUR DESIGN SETTINGS â€” EDIT THESE FIRST
    Brand values live here; each variable explains which site elements it affects.
@@ -50,7 +63,7 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
-  --site-font: "Maitree", ; /* EDIT: body text font stack, form and Bootstrap body font */ 
+  --site-font: "Maitree", Garamond, serif; /* EDIT: body text font stack, form and Bootstrap body font */ 
   --site-heading-font: "Actor"; /* EDIT: font for headings h1â€“h6 */
   --site-base-size: 1rem; /* EDIT: body text size; rem-based sizes depend on root font size */
   --site-line-height: 1.6; /* EDIT: body paragraph line spacing */
