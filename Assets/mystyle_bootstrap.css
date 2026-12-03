@@ -80,8 +80,8 @@ mystyle_bootstrap.css â€” Bootstrap 5.3 Website Theme Overrides
   --site-text-muted: #64748b; /* EDIT: subdued labels, footer text and .text-muted */
   --site-heading: #234E74; /* EDIT: all heading text (h1â€“h6), navbar brand */
   --site-border: #83766e; /* EDIT: cards, forms, tables and component borders */
-  --site-link: #FCAD0F;; /* EDIT: regular hyperlinks; usually follows primary brand colour */
-  --site-link-hover: #451ccc;; /* EDIT: hyperlinks on mouse hover */
+  --site-link: #234E74;; /* EDIT: regular hyperlinks; usually follows primary brand colour i reversed it because of my colour choices*/
+  --site-link-hover: #FCAD0F;; /* EDIT: hyperlinks on mouse hover */
 
   /* Fonts and sizing */
   --site-font: "Maitree", Garamond, serif; /* EDIT: body text font stack, form and Bootstrap body font */ 
@@ -424,6 +424,7 @@ button:focus-visible,
   height: 200px;
   object-fit: cover;
 }
+/* I added a carousel to my home page, index.html, and i used CoPilot to help me figure out how to format it the way I wanted */
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
   filter: invert(1) grayscale(100%);
@@ -438,4 +439,22 @@ button:focus-visible,
   background-color: rgba(var(--site-primary-rgb), 0.8);
   padding: 12px;
   border-radius: 10px;
+}
+.carousel-image {
+  width: 100%;
+  height: 500px; /* Choose the height you want */
+  object-fit: cover;
+  object-position: center;
+}
+.card-image-column {
+  position: relative;
+  min-height: 220px;
+}
+
+.card-side-image {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
 }
