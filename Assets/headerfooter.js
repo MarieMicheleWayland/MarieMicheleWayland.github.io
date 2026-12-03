@@ -10,7 +10,7 @@ class specialheader extends HTMLElement {
     <div class="collapse navbar-collapse" id="navbarSupportedContent">
       <ul class="navbar-nav me-auto mb-2 mb-lg-0">
         <li class="nav-item">
-          <a class="nav-link disabled" aria-current="page" href="../index.html">Home</a>
+          <a class="nav-link" aria-current="page" href="../index.html">Home</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="../Class Exercises/Blog.html">Blog</a>
@@ -34,3 +34,22 @@ class specialheader extends HTMLElement {
   }
 }
 customElements.define('special-header', specialheader);
+class SpecialFooter extends HTMLElement {
+  connectedCallback() {
+    this.innerHTML = `
+      <footer class="bg-light text-center py-4 mt-5 style="--bs-bg-opacity: 0.8;">
+        <div class="container">
+          <p class="mb-2">&copy; ${new Date().getFullYear()} Marmi's World</p>
+          <nav aria-label="Footer navigation">
+            <a href="../index.html" class="mx-2">Home</a>
+            <a href="../Class%20Exercises/About.html" class="mx-2">About</a>
+            <a href="../Class%20Exercises/Blog.html" class="mx-2">Blog</a>
+            <a href="../Class%20Exercises/Projects.html" class="mx-2">Projects</a>
+          </nav>
+        </div>
+      </footer>
+    `;
+  }
+}
+
+customElements.define("special-footer", SpecialFooter);
