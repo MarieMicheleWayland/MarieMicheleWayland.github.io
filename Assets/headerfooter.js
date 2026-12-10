@@ -22,6 +22,9 @@ class specialheader extends HTMLElement {
         <li class="nav-item">
           <a class="nav-link" href="../Website/Projects.html">Projects</a>
         </li>
+        <li class="nav-item">
+          <a class="nav-link" href="../Website/Contact.html">Contact</a>
+        </li>
       </ul>
       <form class="d-flex" role="search">
         <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
@@ -45,6 +48,7 @@ class SpecialFooter extends HTMLElement {
             <a href="../Website/About.html" class="mx-2">About</a>
             <a href="../Website/Blog.html" class="mx-2">Blog</a>
             <a href="../Website/Projects.html" class="mx-2">Projects</a>
+            <a href="../Website/Contact.html" class="mx-2">Contact</a>
           </nav>
         </div>
       </footer>
