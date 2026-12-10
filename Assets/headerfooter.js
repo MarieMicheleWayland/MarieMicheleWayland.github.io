@@ -3,7 +3,7 @@ class specialheader extends HTMLElement {
     this.innerHTML = `
     <nav class="navbar navbar-expand-lg bg-light">
   <div class="container-fluid">
-    <a class="navbar-brand" href="../Class Exercises/About.html">Marmi</a>
+    <a class="navbar-brand" href="../Website/About.html">Marmi</a>
     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
       <span class="navbar-toggler-icon"></span>
     </button>
@@ -13,7 +13,7 @@ class specialheader extends HTMLElement {
           <a class="nav-link" aria-current="page" href="../index.html">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="../Website/Blog/Blog.html">Blog</a>
+          <a class="nav-link" href="../Website/Blog.html">Blog</a>
         </li>
         <li class="nav-item">
           <a class="nav-link" href="../Website/About.html">About</a>
@@ -43,7 +43,7 @@ class SpecialFooter extends HTMLElement {
           <nav aria-label="Footer navigation">
             <a href="../index.html" class="mx-2">Home</a>
             <a href="../Website/About.html" class="mx-2">About</a>
-            <a href="../Website/Blog/Blog.html" class="mx-2">Blog</a>
+            <a href="../Website/Blog.html" class="mx-2">Blog</a>
             <a href="../Website/Projects.html" class="mx-2">Projects</a>
           </nav>
         </div>
