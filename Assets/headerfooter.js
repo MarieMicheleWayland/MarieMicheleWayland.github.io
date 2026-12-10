@@ -13,14 +13,14 @@ class specialheader extends HTMLElement {
           <a class="nav-link" aria-current="page" href="../index.html">Home</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="../Class Exercises/Blog.html">Blog</a>
+          <a class="nav-link" href="../Website/Blog/Blog.html">Blog</a>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="../Class Exercises/About.html">About</a>
+          <a class="nav-link" href="../Website/About.html">About</a>
         </li>
         </li>
         <li class="nav-item">
-          <a class="nav-link" href="../Class Exercises/Projects.html">Projects</a>
+          <a class="nav-link" href="../Website/Projects.html">Projects</a>
         </li>
       </ul>
       <form class="d-flex" role="search">
@@ -42,9 +42,9 @@ class SpecialFooter extends HTMLElement {
           <p class="mb-2">&copy; ${new Date().getFullYear()} Marmi's World</p>
           <nav aria-label="Footer navigation">
             <a href="../index.html" class="mx-2">Home</a>
-            <a href="../Class%20Exercises/About.html" class="mx-2">About</a>
-            <a href="../Class%20Exercises/Blog.html" class="mx-2">Blog</a>
-            <a href="../Class%20Exercises/Projects.html" class="mx-2">Projects</a>
+            <a href="../Website/About.html" class="mx-2">About</a>
+            <a href="../Website/Blog/Blog.html" class="mx-2">Blog</a>
+            <a href="../Website/Projects.html" class="mx-2">Projects</a>
           </nav>
         </div>
       </footer>
