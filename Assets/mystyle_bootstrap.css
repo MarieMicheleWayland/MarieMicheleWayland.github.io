@@ -419,7 +419,7 @@ button:focus-visible,
     animation-iteration-count: 1 !important;
   }
 }
-.thumbnail-image {
+.thumbnail-image {/*for smaller images in the blog post previows */
   width: 150px;
   height: 200px;
   object-fit: cover;
@@ -427,7 +427,8 @@ button:focus-visible,
 /* I added a carousel to my home page, index.html, and i used CoPilot to help me figure out how to format it the way I wanted */
 .carousel-control-prev-icon,
 .carousel-control-next-icon {
-  filter: invert(1) grayscale(100%);
+filter: drop-shadow(0 0 2px black);
+  border-radius: 50%;
 }
 .carousel-title {
   position: absolute;
